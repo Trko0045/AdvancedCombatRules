@@ -1,21 +1,48 @@
-MIT License
+# cmdrGreen License
 
-Copyright (c) 2026 GreenTastic
+Copyright (c) 2026 cmdrGreen
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted to view, study, and contribute to this software for personal and collaborative development purposes, subject to the following conditions.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+### Permissions
+
+- **Viewing:** Anyone may view and inspect the source code.
+- **Modification:** Authorized collaborators may modify the source code within the official project repository.
+- **Collaboration:** Contributions are welcome from individuals authorized by cmdrGreen.
+- **Private use:** Authorized collaborators may use modified versions privately for development and testing.
+
+### Restrictions
+
+Without explicit written permission from cmdrGreen, you may NOT:
+
+- Copy or redistribute the software, in whole or in substantial part.
+- Reupload, republish, mirror, or independently host the software.
+- Create or distribute forks or unofficial versions.
+- Use the source code in other projects.
+- Sell, sublicense, or commercially distribute the software.
+- Claim ownership or authorship of the original work.
+- Distribute modified versions or contributions outside the official project.
+
+### Contributions
+
+Contributions submitted to the official project do not transfer ownership of the original software.
+
+By submitting a contribution, you grant cmdrGreen permission to use, modify, and maintain that contribution as part of the project.
+
+Contributors retain their rights to their original contributions, subject to any separate agreement.
+
+### Copyright
+
+All rights not expressly granted are reserved by cmdrGreen.
+
+Permission for activities outside this license must be obtained directly from cmdrGreen in writing.
+
+### Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+### Third-Party Software
+
+Third-party components remain subject to their respective licenses. This includes MIT-licensed portions originally created by BlockBa5her, for which the original copyright and license notices must be preserved.
